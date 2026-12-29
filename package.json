@@ -2,6 +2,7 @@
   "name": "figchop",
   "private": true,
   "version": "1.0.0",
+  "license": "MIT",
   "type": "module",
   "description": "Offline single-file web tool to identify, edit, and export scientific figure panels",
   "scripts": {
